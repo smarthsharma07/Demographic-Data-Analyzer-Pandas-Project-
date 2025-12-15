@@ -49,9 +49,10 @@ All percentage values are rounded to **one decimal place**, as required.
 ---
 
 ## Project Structure
-demographic-data-analyzer/
+```demographic-data-analyzer/
 ├── demographic_data_analyzer.py # Main analysis logic
 ├── main.py # Local testing runner
 ├── test_module.py # Unit tests (provided by FCC)
 ├── adult.data.csv # Dataset
 └── README.md  
+```
